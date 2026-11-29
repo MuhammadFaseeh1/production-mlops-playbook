@@ -204,7 +204,7 @@ def root():
 def health():
     """Health & readiness check endpoint."""
     return {
-        "status": "degraded",
+        "status": "healthy",
         "model_loaded": model is not None,
         "thread_pool_size": THREAD_POOL_SIZE
     }
